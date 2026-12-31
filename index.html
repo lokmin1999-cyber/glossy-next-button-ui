@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossy Next Button</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<button type="button" id="next" class="next" aria-label="Next">
+<svg viewBox="130 590 1660 830" aria-hidden="true">
+<defs>
+ <linearGradient id="rim" x1="0" x2="1"><stop stop-color="#3b2fd0"/><stop offset=".3" stop-color="#4c5cf0"/><stop offset="1" stop-color="#337bb0"/></linearGradient>
+ <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="240" x2="1200"><stop stop-color="#816be8"/><stop offset="1" stop-color="#80aad6"/></linearGradient>
+ <radialGradient id="knob" cx=".5" cy=".4" r=".65"><stop offset=".55" stop-color="#4862bc"/><stop offset="1" stop-color="#001383"/></radialGradient>
+ <filter id="depth" x="-20%" y="-20%" width="150%" height="150%"><feDropShadow dx="8" dy="13" stdDeviation="4" flood-color="#10103c" flood-opacity=".5"/></filter>
+ <filter id="soft" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+ <clipPath id="clip"><path id="pill" d="M1235 743H500C345 745 238 840 238 955S345 1176 500 1180H1235Z"/></clipPath>
+</defs>
+<ellipse class="shadow" cx="1090" cy="1350" rx="700" ry="30" filter="url(#soft)"/>
+<g class="body">
+ <path fill="url(#rim)" stroke="#14286e" stroke-width="3" d="M1295 646C1330 630 1375 623 1425 623C1610 623 1756 772 1756 955S1610 1286 1425 1286C1375 1286 1335 1278 1298 1264C1200 1268 700 1268 540 1262C300 1255 156 1140 156 955S300 655 540 646C700 640 1200 642 1295 646Z"/>
+ <path fill="#f4f7f8" stroke="#0b1a66" stroke-width="3" d="M1290 676C1330 660 1375 654 1425 654C1595 654 1725 790 1725 955S1595 1255 1425 1255C1375 1255 1330 1246 1290 1234H540C320 1230 188 1120 188 955S320 680 540 676Z"/>
+ <path fill="#0c3148" stroke="#35666f" stroke-width="7" d="M1290 702H520C330 705 204 820 204 955S330 1205 520 1208H1290Z"/>
+ <use href="#pill" fill="url(#face)" stroke="#b9c8ff" stroke-width="4"/>
+ <path class="gloss" d="M330 800Q390 754 500 753H1200" stroke-width="9"/>
+ <g clip-path="url(#clip)"><rect class="shine" x="0" y="700" width="130" height="520"/></g>
+ <g class="letters" filter="url(#depth)">
+  <path d="M371 838H417L482 965H485V838H531V1076H482L418 949H415V1076H371Z"/>
+  <path d="M582 838H715V877H633V933H709V970H633V1035H718V1076H582Z"/>
+  <path d="M757 838H808L839 909L869 838H916L868 953L922 1076H872L837 1002L802 1076H751L809 953Z"/>
+  <path d="M948 838H1101V885H1051V1076H1004V885H948Z"/>
+ </g>
+ <circle cx="1431" cy="955" r="284" fill="#173f50" stroke="#061f33" stroke-width="10"/>
+ <circle cx="1431" cy="955" r="262" fill="#5f79a8" stroke="#3d7478" stroke-width="8"/>
+ <g class="knob">
+  <circle cx="1431" cy="955" r="247" fill="url(#knob)" stroke="#07146c" stroke-width="4"/>
+  <path class="gloss" d="M1265 860Q1320 765 1425 735M1215 925Q1218 895 1228 872" stroke-width="10"/>
+  <g class="arrow" filter="url(#depth)"><path fill="#f1f2f6" d="M1358 830Q1374 794 1405 808Q1485 865 1555 925Q1578 948 1554 970L1408 1086Q1374 1108 1355 1066Q1345 1045 1368 1030L1466 950L1366 872Q1345 853 1358 830Z"/></g>
+ </g>
+ <circle class="ripple" cx="1431" cy="955" r="247"/>
+</g>
+</svg>
+</button>
+<p id="status" role="status">Click the button, or press Enter or Space.</p>
+</main>
+<script src="js/script.js"></script>
+</body>
+</html>
